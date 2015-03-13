@@ -62,3 +62,9 @@ The **ZoomifyServlet** can take four arguments, passed as GET parameters:
  - `begin` : a beginning offset in the pff file (in bytes)
  - `end` : end offset
  - `requestType`: see below
+
+### The requestType parameter
+It can be 0, 1 or 2.
+#### requestType = 2
+Returns the metadata of the PFF file, in  the following format:
+``` Error=0&newSize=124&reply_data=<PFFHEADER WIDTH="7312" HEIGHT="5288" NUMTILES="839" NUMIMAGES="1" HEADERSIZE="16342" VERSION="106" ZA="0" TILESIZE="256" /> ```
