@@ -65,6 +65,20 @@ The **ZoomifyServlet** can take four arguments, passed as GET parameters:
 
 ### The requestType parameter
 It can be 0, 1 or 2.
-#### requestType = 2
+
+#### requestType = 1
 Returns the metadata of the PFF file, in  the following format:
+
 ``` Error=0&newSize=124&reply_data=<PFFHEADER WIDTH="7312" HEIGHT="5288" NUMTILES="839" NUMIMAGES="1" HEADERSIZE="16342" VERSION="106" ZA="0" TILESIZE="256" /> ```
+
+#### requestType = 2
+
+Returns a list of 64 bits integers from the file. Used to retrieve the pointers to tile data, but works for the whole file.
+
+The answer is of the form:
+
+```Error=0&newSize=7557&begin=17402&end=24114&reply_data=31621,        0     6217    11886    17014    22687```
+
+In `reply_data`, the first number (before the comma) is the 8-byte integer that starts at the offset `begin` in the file. (where `begin` is a get parameter that you passed).
+
+The following numbers are the differences between the following 8-byte integers, and the first.
