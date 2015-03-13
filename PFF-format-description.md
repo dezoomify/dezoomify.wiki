@@ -21,7 +21,9 @@ Number of tiles | 0x7c | 4
 width | 0x41c | 4
 height | 0x420 | 4
 
-The size of the header is fixed (0x424 bytes). I don't understand all the bytes in this header. There are many zeros.
+The size of the header is fixed (0x424 bytes). It seems to be composed of three parts of size 904, 136, and 20.
+
+I don't understand all the bytes in this header. There are many zeros.
 
 ### JFIF image headers table
 
