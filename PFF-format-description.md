@@ -1,9 +1,3 @@
-## Constants
-```
-CHUNKSIZE = 256
-HEADEROVERHEAD = 0x424
-```
-
 ## File format description
 A pff file is composed of four parts : 
  - A header, containing general information about the file. Its size is 0x424.
@@ -46,7 +40,17 @@ Remark: the pointers are not aligned. They are all eight bytes long, but they ma
 ### Tiles data 
 This is just a region of the memory that contains the tiles data, glued together (no alignment). So the data of tile number n ends where the data of tile n+1 starts.
 
-I don't know yet how to choose which JFIF header to prepend to which tile.
+Each tile data ends with the following 24-bytes footer:
+
+Data | Offset in file (in bytes) | Size (in bytes)
+--- | --- | ---
+Length of footer (always ==0x18) | 4
+Unknown (always 0) | 4
+Zoom level | 4
+Tile number inside level | 4
+size of the tile contents body in bytes | 4
+index of the JFIF header to use | 4
+
 
 
 ## Tiles numbering
