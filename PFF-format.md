@@ -11,6 +11,7 @@ Data | Offset in file (in bytes) | Size (in bytes)
 `HEADERSIZE`-`HEADEROVERHEAD` | 0x74 | 4
 width | 0x41c | 4
 height | 0x420 | 4
+Offset in the file of tile number `n` | `HEADERSIZE` + n * 8 | 8
 
 ## Algorithm
 Each tile has an index.
