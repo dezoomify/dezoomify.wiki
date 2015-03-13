@@ -35,7 +35,17 @@ First element contents | 0x42C | See previous line
 Size of the 2nd element | 0x42C + (size of the first element) | 4
 Second element contents | ... | ...
 
-Offset in the file of tile number `n` | `HEADERSIZE` + `n` * 8 | 8
+### Table of pointers
+
+Data | Offset in file (in bytes) | Size (in bytes)
+--- | --- | ---
+Offset in the file of tile number `n` | 0x424 + (size of the JFIF table) + `n` * 8 | 8
+
+Remark: the pointers are not aligned. They are all eight bytes long, but they may start at an offset that is not a multiple of 8.
+
+### Tiles data 
+This is just a region of the memory that contains the tiles data, glued together (no alignment). So the data of tile number n ends where the data of tile n+1 starts.
+
 
 ## Algorithm
 Each tile has an index.
