@@ -42,8 +42,8 @@ This is just a region of the memory that contains the tiles data, glued together
 
 Each tile data ends with the following 24-bytes footer:
 
-Data | Offset in file (in bytes) | Size (in bytes)
---- | --- | ---
+Data | Size (in bytes)
+--- | ---
 Length of footer (always ==0x18) | 4
 Unknown (always 0) | 4
 Zoom level | 4
