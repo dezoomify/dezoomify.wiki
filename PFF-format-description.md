@@ -46,6 +46,9 @@ Remark: the pointers are not aligned. They are all eight bytes long, but they ma
 ### Tiles data 
 This is just a region of the memory that contains the tiles data, glued together (no alignment). So the data of tile number n ends where the data of tile n+1 starts.
 
+## Tiles numbering
+Tile number 0 is the topleft tile of the maximum zoom level (the level in which the image is the largest).
+Tiles are then numbered, in this order, from left to right, from top to bottom, from the highest zoom level to the lowest.
 
 ## Algorithm
 Each tile has an index.
