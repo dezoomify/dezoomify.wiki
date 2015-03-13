@@ -53,6 +53,12 @@ I don't know yet how to choose which JFIF header to prepend to which tile.
 Tile number 0 is the topleft tile of the maximum zoom level (the level in which the image is the largest).
 Tiles are then numbered, in this order, from left to right, from top to bottom, from the highest zoom level to the lowest.
 
-## Algorithm
-Each tile has an index.
-The first metadata can be retrieved with a call to the servlet with the peremeter "requestType=1"
+## Servlet API description
+The **ZoomifyServlet** can take four arguments, passed as GET parameters:
+
+ - `file` : the path to the pff file
+ - `vers` : pff file version number
+ - `header` : the size of the JFIF headers table
+ - `begin` : a beginning offset in the pff file (in bytes)
+ - `end` : end offset
+ - `requestType`: see below
