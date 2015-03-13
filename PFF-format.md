@@ -1,6 +1,8 @@
 ## Constants
+```
 CHUNKSIZE = 256
 HEADEROVERHEAD = 1060
+```
 
 ## Algorithm
 Each tile has an index.
