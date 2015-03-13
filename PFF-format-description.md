@@ -73,7 +73,7 @@ Returns the metadata of the PFF file, in  the following format:
 
 #### requestType = 2
 
-Returns a list of 64 bits integers from the file. Used to retrieve the pointers to tile data, but works for the whole file.
+Returns a list of 64 bits integers from the file. Used to retrieve [pointers to tile data](#table-of-pointers), but works for the whole file.
 
 The answer is of the form:
 
@@ -87,3 +87,7 @@ That is, in the example above, there is a tile that starts at offset 31621 and e
 In order to get the image, you can call
 
 ```GET  ZoomifyServlet?requestType=0&begin=31621&end=37838&file=...&head=1```
+
+#### requestType = 0
+
+Returns a tile, with the right header prepended.
