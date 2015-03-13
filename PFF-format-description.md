@@ -45,7 +45,7 @@ Each tile data ends with the following 24-bytes footer:
 Data | Size (in bytes)
 --- | ---
 Length of footer (always ==0x18) | 4
-Unknown (always 0) | 4
+Unknown (image number, in the case of multiple images?) | 4
 Zoom level | 4
 Tile number inside level | 4
 size of the tile contents body in bytes | 4
