@@ -82,3 +82,8 @@ The answer is of the form:
 In `reply_data`, the first number (before the comma) is the 8-byte integer that starts at the offset `begin` in the file. (where `begin` is a get parameter that you passed).
 
 The following numbers are the differences between the following 8-byte integers, and the first.
+That is, in the example above, there is a tile that starts at offset 31621 and ends at offset (31621+6217=37838), another that starts at offset (31621+6217) and ends at offset (31621+11886), etc...
+
+In order to get the image, you can call
+
+```GET  ZoomifyServlet?requestType=0&begin=31621&end=37838&file=...&head=1```
