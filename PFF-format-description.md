@@ -35,7 +35,9 @@ Second element contents | ... | ...
 
 Data | Offset in file (in bytes) | Size (in bytes)
 --- | --- | ---
-Offset in the file of tile number `n` | 0x424 + (size of the JFIF table) + `n` * 8 | 8
+Offset in the file of tile number `n+1` | 0x424 + (size of the JFIF table) + `n` * 8 | 8
+
+The offset of the first tile (tile n°0) is `0x424 + (size of the JFIF table) + 8*numTiles`: it is located right after the table of pointers.
 
 Remark: the pointers are not aligned. They are all eight bytes long, but they may start at an offset that is not a multiple of 8.
 
