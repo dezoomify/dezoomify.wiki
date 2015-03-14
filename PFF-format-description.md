@@ -5,7 +5,7 @@ A pff file is composed of four parts :
  - A table of pointers to the tiles contents.
  - The tile contents.
 
-All numbers are stored in *big endian*.
+All numbers are stored in **big endian**.
 
 ### Header
 
