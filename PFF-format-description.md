@@ -1,1 +1,1 @@
-This page has moved to [the pff-extract wiki](https://github.com/lovasoa/pff-extract/wiki/PFF-file-format).
+This page has moved to [the pff-extract wiki](https://github.com/lovasoa/pff-extract/wiki/Zoomify-PFF-file-format-documentation).
