@@ -1,7 +1,7 @@
 ## Browser bug
 There is a known bug in both firefox and chrome that prevents large images to be saved to disk.
 
-The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524).
+The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). If you are affected by the bug, you can comment on the firefox bug.
 
 ## Node application
 Since the image can't be downloaded using a browser (it's too big), I created a node application that can locally download the image and save it. Here is [your image](https://www.dropbox.com/s/0277bt6uy33v495/babel17.jpg?dl=0)
