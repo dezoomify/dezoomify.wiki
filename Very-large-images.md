@@ -1,5 +1,3 @@
-# Very large images
-
 ## Browser bug
 There is a known bug in both firefox and chrome that prevents large images to be saved to disk.
 
