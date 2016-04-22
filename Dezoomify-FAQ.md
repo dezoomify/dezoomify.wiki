@@ -15,4 +15,10 @@ Sometimes, dezoomify fails to find the required information file. You can try to
 
 In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). Refresh the page (press F5). You will see all the resources used by the page appear in the network inspector. Search for the image information file (usually a small *.json*, *.xml*, or *.dzi* file). For zoomify, this file is called *ImageProperties.xml*. Paste the the URL to this information file to dezoomify. It should then be able to load your image.
 
-## The 
+## I have too much money and want to give you some.
+I don't accept donations, but if you want to pay for hosting the main dezoomify server, get in touch through github issues. 
+
+## My problem isn't listed above.
+Then you should [open an issue here](https://github.com/lovasoa/dezoomify/issues). Please include 
+
+And if you know javascript, your contributions are welcome :+1:
