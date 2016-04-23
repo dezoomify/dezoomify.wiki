@@ -3,6 +3,10 @@ There is a known bug in both firefox and chrome that prevents large images to be
 
 The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). If you are affected by the bug, you can comment on the firefox bug.
 
+Dezoomify implements two solutions to work around this bug:
+ * Use the [dezoomify node application](#node-application) : this solution requires you to download tools, but works even with very large images.
+ * Make dezoomify [require tiles through a proxy](#tiles-proxy).
+
 ## Node application
 Since the image can't be downloaded using a browser (because of the aforementioned bug), [I](https://github.com/lovasoa) created a node application that can locally download the image and save it.
 
@@ -29,3 +33,18 @@ It takes two arguments
 ```sh
 node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
 ```
+
+## Tiles proxy
+Just open your browser console before starting the dezoomification, and type: 
+```js
+ZoomManager.proxy_tiles = "proxy.php";
+```
+
+The tiles will load slower, but at the and, you will be offered a *Save image* button, that allows you to save the image to your computer.
+
+### Explanations
+Browsers [forbid](https://developer.mozilla.org/en-US/docs/Web/HTML/CORS_enabled_image) scripts from accessing images if the server from which they come doesn't explicitly allows it. This means that by default, dezoomify can't access images, and can't offer a *Save image* button.
+
+The line above makes dezoomify download tiles through a proxy (`proxy.php`) that explicitly allows the script to access the images.
+
+This is slower, because images are not downloaded directly. If you want it to be faster, you can use your own proxy. There is a fast proxy available in this repository, in `node-app/proxy.js`. You can lauch it with node, and then use `http://127.0.0.1:8181/` instead of `proxy.php`.
