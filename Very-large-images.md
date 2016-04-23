@@ -47,4 +47,4 @@ Browsers [forbid](https://developer.mozilla.org/en-US/docs/Web/HTML/CORS_enabled
 
 The line above makes dezoomify download tiles through a proxy (`proxy.php`) that explicitly allows the script to access the images.
 
-This is slower, because images are not downloaded directly. If you want it to be faster, you can use your own proxy. There is a fast proxy available in this repository, in `node-app/proxy.js`. You can lauch it with node, and then use `http://127.0.0.1:8181/` instead of `proxy.php`.
+This is slower, because images are not downloaded directly. If you want it to be faster, you can use your own proxy. There is a fast proxy available in this repository, in [`node-app/proxy.js`](https://github.com/lovasoa/dezoomify/blob/master/node-app/proxy.js). You can lauch it with node, and then use `http://127.0.0.1:8181/` instead of `proxy.php`.
