@@ -4,7 +4,7 @@ There is a known bug in both firefox and chrome that prevents large images to be
 The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). If you are affected by the bug, you can comment on the firefox bug.
 
 Dezoomify implements two solutions to work around this bug:
- * Use the [dezoomify node application](#node-application) : this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image).
+ * Use the [dezoomify node application](#node-application) : this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image, though).
  * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images. 
 
 ## Node application
