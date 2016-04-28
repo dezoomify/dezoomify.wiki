@@ -8,7 +8,9 @@ If it doesn't work, see the other questions below.
 ## 'Select automatically' doesn't work. How to know which radio box to check ?
 The radio boxes allow you to choose the dezoomer used for your image.
 Sometimes, the name of the dezoomer will appear along with the image viewer.
-Sometimes, it doesn't. If so, you can try to right-click the zoomable image from your browser, then choose *Inspect this element*, and try to find clues about the dezoomer used in the code that appears.
+Sometimes, it doesn't. If so, you can try to right-click the zoomable image from your browser, then choose *Inspect this element*, and try to find clues about the dezoomer used in the code that appears. Alternatively,you can view the source code of the page using `Ctrl-U` on most browsers.
+
+If you found the right dezoomer to use, but dezoomify still doesn't work, see the next point.
 
 ## The image uses an image viewer supported by dezoomify, but dezoomify still doesn't work. What to do ?
 Sometimes, dezoomify fails to find the required information file. You can try to find it yourself.
