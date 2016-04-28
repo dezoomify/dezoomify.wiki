@@ -12,7 +12,8 @@ Sometimes, it doesn't. If so, you can try to right-click the zoomable image from
 
 If you found the right dezoomer to use, but dezoomify still doesn't work, see the next point.
 
-## The image uses an image viewer supported by dezoomify, but dezoomify still doesn't work. What to do ?
+## The page uses an image viewer supported by dezoomify, but dezoomify still doesn't work. What to do ?
+
 Sometimes, dezoomify fails to find the required information file. You can try to find it yourself.
 
  * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). ![Open network console in firefox](http://pix.toile-libre.org/upload/original/1461842999.png)
