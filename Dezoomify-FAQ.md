@@ -13,11 +13,11 @@ Sometimes, it doesn't. If so, you can try to right-click the zoomable image from
 ## The image uses an image viewer supported by dezoomify, but dezoomify still doesn't work. What to do ?
 Sometimes, dezoomify fails to find the required information file. You can try to find it yourself.
 
- * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox).
- * Select *XHR* at the bottom of the inspector.
+ * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). ![Open network console in firefox](http://pix.toile-libre.org/upload/original/1461842999.png)
+ * Select *XHR* at the bottom of the inspector. ![network console XHR](http://pix.toile-libre.org/upload/original/1461843046.png)
  * Refresh the page (press F5). If not done already, display the zoomable image inside the page.
- * You will see all the resources loaded by the page appear in the network inspector. Search for the image information file. it's usually a small (< 5 Kb) `.json`, `.xml`, or `.dzi` file. For zoomify, this file is called *ImageProperties.xml*.
- * Copy the URL of this small file.
+ * You will see all the resources loaded by the page appear in the network inspector. Search for the image information file. it's usually a small (< 5 Kb) `.json`, `.xml`, or `.dzi` file. For zoomify, this file is called *ImageProperties.xml*. ![Found meta file](http://pix.toile-libre.org/upload/original/1461843093.png)
+ * Copy the URL of this small file. ![copy url](http://pix.toile-libre.org/upload/original/1461843129.png)
  * Paste the the URL to this information file to dezoomify. It should then be able to load your image.
 
 ## The image downloads, I can see it, but I cannot save it to my computer. How do I download it?
