@@ -30,6 +30,13 @@ Unfortunately, you may very well be touched by [this firefox bug](https://bugzil
 I don't accept donations, but if you want to pay for hosting the main dezoomify server, get in touch through github issues. 
 
 ## My problem isn't listed above.
-Then you should [open an issue here](https://github.com/lovasoa/dezoomify/issues). Please include 
+First, try to desactivate all your browser plugins. Some poorly coded plugins may prevent dezoomify from working.
+If it still doesn't work, you may have discovered a bug in dezoomify.
+So you should [open an issue here](https://github.com/lovasoa/dezoomify/issues).
+Please include all the information that may help me solve your issue : 
+  * the URL of the web page containing your image
+  * if you get a red error message, copy & paste it.
+  * the name and version of your web browser
+  * if your problem is hard to describe, you can include one or several screenshots.
 
 And if you know javascript, your contributions are welcome :+1:
