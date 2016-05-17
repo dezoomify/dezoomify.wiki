@@ -13,15 +13,27 @@ Since the image can't be downloaded using a browser (because of the aforemention
 ### How to use
 If you want to use the node application yourself, it's located in the `node-app` directory of this repository.
 Install [node](http://nodejs.org/) (v5 or more).
-#### Install
-```sh
-# download dezoomify:
-$ git clone https://github.com/lovasoa/dezoomify.git
-# go to the application repository :
-$ cd dezoomify/node-app
-# install dependencies :
+
+### Install
+
+#### Dependencies
+ * [NodeJS](https://nodejs.org/en/), version 5 or more. ([Installation instructions](https://nodejs.org/en/download/))
+
+#### Download the script
+From your terminal, type:
+
+`git clone https://github.com/lovasoa/dezoomify.git`
+
+#### go to the application repository
+`cd dezoomify/node-app`
+
+#### install dependencies
+```
 npm install
 ```
+### Installation video tutorial for Ubuntu
+[![asciicast](https://asciinema.org/a/0oeuqxp8d9sfqpkq3v2qswfmh.png)](https://asciinema.org/a/0oeuqxp8d9sfqpkq3v2qswfmh)
+
 #### Usage
 The script to use is `dezoomify-node.js`.
 
