@@ -18,6 +18,10 @@ Install [node](http://nodejs.org/) (v5 or more).
 
 #### Dependencies
  * [NodeJS](https://nodejs.org/en/), version 5 or more. ([Installation instructions](https://nodejs.org/en/download/))
+ * node-canvas
+
+On ubuntu, install it with:
+
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install nodejs libcairo2-dev libjpeg8-dev libpango1.0-dev libgif-dev build-essential g++
