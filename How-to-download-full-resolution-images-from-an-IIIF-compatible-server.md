@@ -23,4 +23,4 @@ You just have to find the adress of the server that serves their zoomable images
   * In that case, the `region` is `2048,2048,1024,1024` and the `size` is `1024,`
  * Replace the `region` by `full`, the `size` by `full` and the `quality` by `native`.
    * In our previous examples, that gives `http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/full/full/0/native.jpg`
- * And voilà! You have found the url of the full-quality image.
+ * And voilà! You found the url of the full-quality image.
