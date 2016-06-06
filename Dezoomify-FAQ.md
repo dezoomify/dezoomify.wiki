@@ -28,7 +28,7 @@ Yes, there is!
 
 Dezoomify has a *generic* dezoomer, that tries to be clever and guess how many tiles there are, and stitch them together.
 
-If you image is composed of multiple tiles, find the url of the tiles. For instance, you can use the Network inspector of your browser (`Ctrl-Shift-Q` on Firefox). Once you found an image url, try to spot inside it the coordinates of the tile inside the global image. Replace the horizontal coordinate by `{{X}}`` and the vertical coordinate by `{{Y}}`.
+If your image is composed of multiple tiles, find the url of the tiles. For instance, you can use the Network inspector of your browser (`Ctrl-Shift-Q` on Firefox). Once you found an image url, try to spot inside it the coordinates of the tile inside the global image. Replace the horizontal coordinate by `{{X}}` and the vertical coordinate by `{{Y}}`.
 
 Paste the resulting url in dezoomify. The generic dezoomer should be able to dezoom it. 
 
