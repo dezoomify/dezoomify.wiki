@@ -23,6 +23,15 @@ Sometimes, dezoomify fails to find the required information file. You can try to
  * Copy the URL of this small file. ![copy url](http://pix.toile-libre.org/upload/original/1461843129.png)
  * Paste the the URL to this information file to dezoomify. It should then be able to load your image.
 
+## The page uses an image viewer that is not supported by dezoomify. Is there still a chance ?
+Yes, there is!
+
+Dezoomify has a *generic* dezoomer, that tries to be clever and guess how many tiles there are, and stitch them together.
+
+If you image is composed of multiple tiles, find the url of the tiles. For instance, you can use the Network inspector of your browser (`Ctrl-Shift-Q` on Firefox). Once you found an image url, try to spot inside it the coordinates of the tile inside the global image. Replace the horizontal coordinate by `{{X}}`` and the vertical coordinate by `{{Y}}`.
+
+Paste the resulting url in dezoomify. The generic dezoomer should be able to dezoom it. 
+
 ## The image downloads, I can see it, but I cannot save it to my computer. How do I download it?
 Unfortunately, you may very well be touched by [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). Fortunately, there is still a way to save your image. See [the wiki page about big images](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
 
