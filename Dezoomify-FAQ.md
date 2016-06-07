@@ -32,6 +32,9 @@ If your image is composed of multiple tiles, find the url of the tiles. For inst
 
 Paste the resulting url in dezoomify. The generic dezoomer should be able to dezoom it. 
 
+### Tutorial video
+There is a tutorial video about the "generic dezoomer" on youtube: https://youtu.be/SY1dZe7MrUQ.
+
 ## The image downloads, I can see it, but I cannot save it to my computer. How do I download it?
 Unfortunately, you may very well be touched by [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). Fortunately, there is still a way to save your image. See [the wiki page about big images](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
 
