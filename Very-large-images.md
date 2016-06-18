@@ -16,24 +16,31 @@ Install [node](http://nodejs.org/) (v5 or more).
 
 ### Install
 
-#### Dependencies
- * [NodeJS](https://nodejs.org/en/), version 5 or more. ([Installation instructions](https://nodejs.org/en/download/))
- * node-canvas
-
-On ubuntu, install it with:
+On an ubuntu installation, you should be able to just copy and paste this to a terminal:
 
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install nodejs libcairo2-dev libjpeg8-dev libpango1.0-dev libgif-dev build-essential g++
+git clone https://github.com/lovasoa/dezoomify.git
+cd dezoomify/node-app
+npm install
+node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
 ```
 
-#### Download the script
-From your terminal, type:
+This performs all the steps described in the *Installation details* part of this page, and download the zoomable image from `http://www.hyper-photo.com/hyperpano/babel17/`. Of course, you will want to change this URL at the end of the script above.
 
-`git clone https://github.com/lovasoa/dezoomify.git`
+
+### Installation details
+
+#### Dependencies
+ * [NodeJS](https://nodejs.org/en/), version 5 or more. ([Installation instructions](https://nodejs.org/en/download/))
+ * node-canvas
+
+#### Download the script
+Clone it using git from `https://github.com/lovasoa/dezoomify.git`
 
 #### go to the application repository
-`cd dezoomify/node-app`
+Change your current directory `dezoomify/node-app`
 
 #### install dependencies
 ```
