@@ -39,9 +39,9 @@ There is a tutorial video about the "generic dezoomer" on youtube: https://youtu
 Unfortunately, you may very well be touched by [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). Fortunately, there is still a way to save your image. See [the wiki page about big images](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
 
 ## Dezoomify shows a progress bar, but my image appears to be completely blank.
-This might be due to [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1282074). Firefox limits the maximum amount of memory it can allocate for any surface that will be drawn on screen. This limitation is, at the time of writing, set to `500.000.000`. If the result of `the height of your image x the width of your image x 4` is over this value, firefox will refuse to allocate memory for it, and display a white canvas. 
+This might be due to your browser limiting the maximum amount of memory it can allocate for any surface that will be drawn on screen (see [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1282074) for instance). This limitation is, at the time of writing, set to `500.000.000` on firefox. If the result of `the height of your image x the width of your image x 4` is over this value, firefox will refuse to allocate memory for it, and display a white canvas. 
 
-You can change this limit, but be warned, it's dangerous: if it's too low, your browser will refuse to render anything, and if it's too high, its big allocations may crash not only firefox, but also your graphic card driver.
+On firefox, you can change this limit and thus display the image, but be warned, it's dangerous: if the limit is too low, your browser will refuse to render anything, and if it's too high, its big allocations may crash not only firefox, but also your graphic card driver.
 
 To change this limit, in firefox, open a new page, and type `about:config` in the address bar. Click `I accept the risk`. Right-click anywhere in the list that appears, and choose *New > Integer*. Set the preference name to `gfx.max-alloc-size`, and the value to, for instance `2000000000`. Resatart firefox. I would strongly advise that you do it only if you really need it, and set the value back to `500000000` once you've downloaded your image.
 
