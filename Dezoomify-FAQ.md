@@ -36,7 +36,7 @@ Paste the resulting url in dezoomify. The generic dezoomer should be able to dez
 There is a tutorial video about the "generic dezoomer" on youtube: https://youtu.be/SY1dZe7MrUQ.
 
 ## The image downloads, I can see it, but I cannot save it to my computer. How do I download it?
-Unfortunately, you may very well be touched by [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). Fortunately, there is still a way to save your image. See [the wiki page about big images](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
+If your image is very large, it might happen that your web browser will display it, but crash or do nothing when you right-click and select "Save image as". Chrome in particular is known to be affected by this bug. There is nothing you can do about that, but use another browser. Firefox [solved this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524) not long ago, so you should be able to save even quite large images with it. In firefox, if the image is very large, the browser will freeze for a few seconds when you click "Save image as", but everything will work then.
 
 ## Dezoomify shows a progress bar, but my image appears to be completely blank.
 This might be due to your browser limiting the maximum amount of memory it can allocate for any surface that will be drawn on screen (see [this firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1282074) for instance). This limitation is, at the time of writing, set to `500.000.000` on firefox. If the result of `the height of your image x the width of your image x 4` is over this value, firefox will refuse to allocate memory for it, and display a white canvas. 
