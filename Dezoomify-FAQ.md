@@ -17,7 +17,7 @@ If you found the right dezoomer to use, but dezoomify still doesn't work, see th
 Sometimes, dezoomify fails to find the required information file. You can try to find it yourself.
 
  * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). ![Open network console in firefox](http://pix.toile-libre.org/upload/original/1461842999.png)
- * Select *XHR* at the bottom of the inspector. ![network console XHR](http://pix.toile-libre.org/upload/original/1461843046.png)
+ * Select *XHR* at the top of the inspector. ![network console XHR](http://pix.toile-libre.org/upload/original/1461843046.png)
  * Refresh the page (press F5). If not done already, display the zoomable image inside the page.
  * You will see all the resources loaded by the page appear in the network inspector. Search for the image information file. it's usually a small (< 5 Kb) `.json`, `.xml`, or `.dzi` file. For zoomify, this file is called *ImageProperties.xml*. ![Found meta file](http://pix.toile-libre.org/upload/original/1461843093.png)
  * Copy the URL of this small file. ![copy url](http://pix.toile-libre.org/upload/original/1461843129.png)
