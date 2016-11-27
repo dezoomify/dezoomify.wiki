@@ -13,3 +13,7 @@ In order to work, dezoomify needs to know at least the width and height of the f
 The first step is to collect this information, which is not difficult with the help of a network inspector.
 
 First open your browser's network inspector (in firefox: *Tools > Web development > Network inspector*), and load the page containing the image in your browser.
+
+Then zoom and pan the image inside the page. While you do so, you should see network requests being made. Try to understand how a tile position inside the image maps to its URL.
+
+You should also find a small `json` or `xml` file containing the meta-information. If there is no such file, then the information might be inside the page source (in firefox: `Ctrl-U` to see the source).
