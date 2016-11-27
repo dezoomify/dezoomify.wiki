@@ -35,6 +35,12 @@ Paste the resulting url in dezoomify. The generic dezoomer should be able to dez
 ### Tutorial video
 There is a tutorial video about the "generic dezoomer" on youtube: https://youtu.be/SY1dZe7MrUQ.
 
+## It still doesn't work
+
+It might happen that the image format is a little unconventional, and that the generic dezoomer doesn't work.
+
+In this case, a new dezoomer will have to be written. You may want to try and [write your own dezoomer](https://github.com/lovasoa/dezoomify/wiki/How-to-add-support-for-a-new-website).
+
 ## The image downloads, I can see it, but I cannot save it to my computer. How do I download it?
 If your image is very large, it might happen that your web browser will display it, but crash or do nothing when you right-click and select "Save image as". Chrome in particular is known to be affected by this bug. There is nothing you can do about that, but use another browser. Firefox [solved this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524) not long ago, so you should be able to save even quite large images with it. In firefox, if the image is very large, the browser will freeze for a few seconds when you click "Save image as", but everything will work then.
 
