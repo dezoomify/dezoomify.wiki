@@ -8,7 +8,7 @@ Dezoomify implements two solutions to work around this bug:
  * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images. 
 
 ## Shell script
-There is a basic shell script that may work if your image tiles URL are simple: https://github.com/lovasoa/dezoom.sh
+There is a basic [shell script](https://en.wikipedia.org/wiki/Shell_script) that may work if your image tiles URL are simple: https://github.com/lovasoa/dezoom.sh
 
 ## Node application
 Since the image can't be downloaded using a browser (because of the aforementioned bug), [I](https://github.com/lovasoa) created a node application that can locally download the image and save it.
