@@ -5,10 +5,16 @@ The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoo
 
 Dezoomify implements two solutions to work around this bug:
  * Use the [dezoomify node application](#node-application) : this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image, though).
- * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images. 
+ * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images.
 
+You can also choose to use something other than dezoomify. For example, there is a [shell script](#shell-script) that can download tiles and assemble them.
+ 
 ## Shell script
-There is a basic [shell script](https://en.wikipedia.org/wiki/Shell_script) that may work if your image tiles URL are simple: https://github.com/lovasoa/dezoom.sh
+There is a basic [shell script](https://en.wikipedia.org/wiki/Shell_script) that may work if your image tiles URL are simple.
+Using it on MacOS and Linux is easy, on windows you will have to install cygwin and its dependencies first.
+
+Detailed instruction on how to use it are available on its project page: 
+https://github.com/lovasoa/dezoom.sh
 
 ## Node application
 Since the image can't be downloaded using a browser (because of the aforementioned bug), [I](https://github.com/lovasoa) created a node application that can locally download the image and save it.
