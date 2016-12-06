@@ -70,4 +70,4 @@ Please include all the information that may help me solve your issue :
   * the name and version of your web browser
   * if your problem is hard to describe, you can include one or several screenshots.
 
-And if you know javascript, your contributions are welcome :+1:
+And if you know javascript, [your contributions are welcome](https://github.com/lovasoa/dezoomify/wiki/How-to-add-support-for-a-new-website) :+1:
