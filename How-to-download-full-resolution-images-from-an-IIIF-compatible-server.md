@@ -24,3 +24,12 @@ You just have to find the adress of the server that serves their zoomable images
  * Replace the `region` by `full`, the `size` by `full` and the `quality` by `native`.
    * In our previous examples, that gives `http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/full/full/0/native.jpg`
  * And voilà! You found the url of the full-quality image.
+
+## If maximum size is limited
+
+An IIIF server can be configured to limit the maximum size of downloaded images.
+In that case, you may want to use dezoomify on that image.
+
+If you are in that case, follow the instructions above, and once you get the tiles URL (`{scheme}://{server}{/prefix}/{identifier}/{region}/{size}/{rotation}/{quality}.{format}`), enter it into dezoomify in the following form:
+
+`{scheme}://{server}{/prefix}/{identifier}/info.json`
