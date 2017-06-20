@@ -23,7 +23,7 @@ Since the image can't be downloaded using a browser (because of the aforemention
 If you want to use the node application yourself, it's located in the `node-app` directory of this repository.
 Install [node](http://nodejs.org/) (v5 or more).
 
-### Install
+### Install (Ubuntu)
 
 On an ubuntu installation, you should be able to just copy and paste this to a terminal:
 
@@ -38,12 +38,60 @@ node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.
 
 This performs all the steps described in the *Installation details* part of this page, and download the zoomable image from `http://www.hyper-photo.com/hyperpano/babel17/`. Of course, you will want to change this URL at the end of the script above.
 
+### Install (Mac OS X)
+
+The following method has been tested on OS X El Captian Version 10.11.5.
+
+1. Install Homebrew if you haven't already. To do so, paste the following into Terminal: 
+   
+   `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`
+
+2. Install NodeJS:
+
+   `brew install node`
+
+3. Next you have to install node-canvas, but you can only do this if you have Cairo and Pango installed. You can read about that [here](https://github.com/Automattic/node-canvas) if you want, or just follow the instructions below.
+
+4. To install Cairo and Pango:
+
+   `brew install pkg-config cairo pango libpng jpeg giflib
+`
+
+5. Now you can install node-canvas:
+
+   `npm install canvas
+`
+
+6. Download the script for Dezoomify from github by pasting the following into Terminal:
+
+   `git clone https://github.com/lovasoa/dezoomify.git
+`
+
+7. Now change the Terminal directory to the application repository:
+
+   `cd dezoomify/node-app
+`
+
+8. Install dependencies:
+
+   `npm install
+`
+
+9. Test to see if it worked by using the following in terminal:
+
+   `node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
+`
+
+**NOTE**: Remember that in order to run the line above, you must change the directory to `dezoomify/node-app`. That means that if you close out of Terminal, open it back up again, and run this line without changing the directory, it will not work. You must first change the directory to `dezoomify/node-app` before running the line above.
+
+10. Now that the image has been downloaded, locate the `node-app` folder to find the .jpg (you should be able to find it in `Users/yourUserName/dezoomify/node-app`).
 
 ### Installation details
 
 #### Dependencies
  * [NodeJS](https://nodejs.org/en/), version 5 or more. ([Installation instructions](https://nodejs.org/en/download/))
- * node-canvas
+ * [node-canvas](https://github.com/Automattic/node-canvas)
 
 #### Download the script
 Clone it using git from `https://github.com/lovasoa/dezoomify.git`
