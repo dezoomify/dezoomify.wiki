@@ -4,14 +4,14 @@ There is a known bug in both firefox and chrome that prevents large images to be
 The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). If you are affected by the bug, you can comment on the firefox bug.
 
 Dezoomify implements two solutions to work around this bug:
- * Use the [dezoomify node application](#node-application) : this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image, though).
+ * Use the [dezoomify node application](#node-application): this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image, though).
  * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images.
 
 You can also choose to use something other than dezoomify. For example, there is a [shell script](#shell-script) that can download tiles and assemble them.
  
 ## Shell script
 There is a basic [shell script](https://en.wikipedia.org/wiki/Shell_script) that may work if your image tiles URL are simple.
-Using it on MacOS and Linux is easy, on windows you will have to install cygwin and its dependencies first.
+Using it on macOS and Linux is easy, on windows you will have to install cygwin and its dependencies first.
 
 Detailed instruction on how to use it are available on its project page: 
 https://github.com/lovasoa/dezoom.sh
@@ -27,7 +27,7 @@ Install [node](http://nodejs.org/) (v5 or more).
 
 On an ubuntu installation, you should be able to just copy and paste this to a terminal:
 
-```
+```shell
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install nodejs libcairo2-dev libjpeg8-dev libpango1.0-dev libgif-dev build-essential g++
 git clone https://github.com/lovasoa/dezoomify.git
@@ -38,52 +38,48 @@ node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.
 
 This performs all the steps described in the *Installation details* part of this page, and download the zoomable image from `http://www.hyper-photo.com/hyperpano/babel17/`. Of course, you will want to change this URL at the end of the script above.
 
-### Install (Mac OS X)
+### Install (macOS)
 
-The following method has been tested on OS X El Captian Version 10.11.5.
-
-1. Install Homebrew if you haven't already. To do so, paste the following into Terminal: 
-   
-   `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`
+1. [Install Homebrew](https://brew.sh) if you haven't already.
 
 2. Install NodeJS:
 
-   `brew install node`
+   ```shell
+   brew install node
+   ```
 
-3. Next you have to install node-canvas, but you can only do this if you have Cairo and Pango installed. You can read about that [here](https://github.com/Automattic/node-canvas) if you want, or just follow the instructions below.
+3. Install [node-canvas](https://github.com/Automattic/node-canvas) and its dependencies:
 
-4. To install Cairo and Pango:
+   ```shell
+   brew install cairo pango jpeg giflib
+   npm install canvas
+   ```
 
-   `brew install pkg-config cairo pango libpng jpeg giflib
-`
+6. Download the script for Dezoomify from GitHub:
 
-5. Now you can install node-canvas:
+   ```shell
+   git clone https://github.com/lovasoa/dezoomify.git
+   ```
 
-   `npm install canvas
-`
+7. Change the Terminal directory to the application repository:
 
-6. Download the script for Dezoomify from github by pasting the following into Terminal:
-
-   `git clone https://github.com/lovasoa/dezoomify.git
-`
-
-7. Now change the Terminal directory to the application repository:
-
-   `cd dezoomify/node-app
-`
+   ```shell
+   cd dezoomify/node-app
+   ```
 
 8. Install dependencies:
 
-   `npm install
-`
+   ```shell
+   npm install
+   ```
 
-9. Test to see if it worked by using the following in terminal:
+9. Test to see if it worked:
 
-   `node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
-`
+   ```shell
+   node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
+   ```
 
-**NOTE**: Remember that in order to run the line above, you must change the directory to `dezoomify/node-app`. That means that if you close out of Terminal, open it back up again, and run this line without changing the directory, it will not work. You must first change the directory to `dezoomify/node-app` before running the line above.
+   **Note**: To run the line above, you must change the directory to `dezoomify/node-app`. That means that if you close out of Terminal, open it back up again, and run this line without changing the directory, it will not work. You must first change the directory to `dezoomify/node-app` before running the line above.
 
 10. Now that the image has been downloaded, locate the `node-app` folder to find the .jpg (you should be able to find it in `Users/yourUserName/dezoomify/node-app`).
 
