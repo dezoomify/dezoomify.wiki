@@ -51,7 +51,7 @@ This performs all the steps described in the *Installation details* part of this
 3. Install [node-canvas](https://github.com/Automattic/node-canvas) and its dependencies:
 
    ```shell
-   brew install cairo pango jpeg giflib
+   brew install pkg-config cairo pango libpng jpeg giflib
    npm install canvas
    ```
 
