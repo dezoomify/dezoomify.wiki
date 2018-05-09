@@ -42,38 +42,33 @@ This performs all the steps described in the *Installation details* part of this
 
 1. [Install Homebrew](https://brew.sh) if you haven't already.
 
-2. Install NodeJS:
+2. Install NodeJS, [node-canvas](https://github.com/Automattic/node-canvas), and its dependencies:
 
    ```shell
-   brew install node
-   ```
-
-3. Install [node-canvas](https://github.com/Automattic/node-canvas) and its dependencies:
-
-   ```shell
-   brew install pkg-config cairo pango libpng jpeg giflib
+   xcode-select --install
+   brew install node pkg-config cairo pango libpng jpeg giflib
    npm install canvas
    ```
 
-6. Download the script for Dezoomify from GitHub:
+3. Download the script for Dezoomify from GitHub:
 
    ```shell
    git clone https://github.com/lovasoa/dezoomify.git
    ```
 
-7. Change the Terminal directory to the application repository:
+4. Change the Terminal directory to the application repository:
 
    ```shell
    cd dezoomify/node-app
    ```
 
-8. Install dependencies:
+5. Install dependencies:
 
    ```shell
    npm install
    ```
 
-9. Test to see if it worked:
+6. Test to see if it worked:
 
    ```shell
    node dezoomify-node.js "http://www.hyper-photo.com/hyperpano/babel17/" "babel17.jpg"
@@ -81,7 +76,7 @@ This performs all the steps described in the *Installation details* part of this
 
    **Note**: To run the line above, you must change the directory to `dezoomify/node-app`. That means that if you close out of Terminal, open it back up again, and run this line without changing the directory, it will not work. You must first change the directory to `dezoomify/node-app` before running the line above.
 
-10. Now that the image has been downloaded, locate the `node-app` folder to find the .jpg (you should be able to find it in `Users/yourUserName/dezoomify/node-app`).
+7. Now that the image has been downloaded, locate the `node-app` folder to find the .jpg (you should be able to find it in `Users/yourUserName/dezoomify/node-app`).
 
 ### Installation details
 
