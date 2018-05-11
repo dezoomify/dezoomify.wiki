@@ -1,5 +1,7 @@
 Dezoomify can be used through the Terminal for faster operation, batch processing, and saving large images. This works through a [Node.js](https://nodejs.org/en/) application that downloads the image and saves it.
 
+A separate [shell script](https://github.com/lovasoa/dezoom.sh) is also available.
+
 # Requirements
  * [NodeJS](https://nodejs.org/), version 5 or greater.
  * [node-canvas](https://github.com/Automattic/node-canvas)
