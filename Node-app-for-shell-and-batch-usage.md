@@ -31,11 +31,11 @@ The `sleep` command pauses Dezoomify between each image to reduce server load (i
 
 1. [Install Homebrew](https://brew.sh).
 
-2. Install NodeJS and the dependencies for [node-canvas](https://github.com/Automattic/node-canvas):
+2. Install NodeJS:
 
    ```shell
    xcode-select --install
-   brew install node pkg-config cairo pango libpng jpeg giflib
+   brew install node
    ```
 
 3. Download the script for Dezoomify from GitHub:
