@@ -7,6 +7,14 @@ Dezoomify also implements two solutions to work around this bug:
 
 You can also choose to use something other than dezoomify. For example, there is a [shell script](#shell-script) that can download tiles and assemble them.
 
+# Limiting the size of the image
+You can have dezoomify generate a smaller image, in order to work around your browser's memory limitations.
+Before creating the canvas, dezoomify checks whether its area (width x height in pixels) is larger than `UI.MAX_CANVAS_AREA`. If so, it scales the image down. The default value for the maximum area is 268,435,456 which should work in most browsers. If your browsers requires scaling down images even further, you can set the value in your browser console with, for instance:
+
+```js
+UI.MAX_CANVAS_AREA = 16777216
+```
+
 # Using Dezoomify in the shell
 
 There are two options for using Dezoomify through a terminal:
