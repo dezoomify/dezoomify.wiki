@@ -55,7 +55,7 @@ There are two ways of fixing this.
 
 ### Lower the image size
 You can tell dezoomify to scale the image down as it downloads it. The resulting image will be smaller, but this has the advantage of not having to play with the browser's settings, making it unstable.
-Open your browser's console and type:
+[Open your browser's console](https://kb.mailster.co/how-can-i-open-the-browsers-console/) and type:
 
 ```js
 UI.MAX_CANVAS_AREA = 67108864
