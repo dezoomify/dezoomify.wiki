@@ -38,6 +38,7 @@ There is a tutorial video about the "generic dezoomer" on youtube: https://youtu
 ## It still doesn't work
 
 It might happen that the image format is a little unconventional, and that the generic dezoomer doesn't work.
+You can try [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs), a command-line desktop application that allows you to specify a custom image tiling logic. 
 
 In this case, a new dezoomer will have to be written. You may want to try and [write your own dezoomer](https://github.com/lovasoa/dezoomify/wiki/How-to-add-support-for-a-new-website).
 
