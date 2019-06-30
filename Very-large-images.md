@@ -25,7 +25,7 @@ There are two options for using Dezoomify through a terminal:
 
 # Tiles proxy
 
-Just open your browser console before starting the dezoomification, and type:
+Just [open your browser console](https://kb.mailster.co/how-can-i-open-the-browsers-console/) before starting the dezoomification, and type:
 
 ```js
 ZoomManager.proxy_tiles = "proxy.php";
