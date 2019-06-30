@@ -21,6 +21,7 @@ There are two options for using Dezoomify through a terminal:
 
 - A [Node.js app](https://github.com/lovasoa/dezoomify/wiki/Node-app-for-shell-and-batch-usage).
 - A [Shell script](https://github.com/lovasoa/dezoom.sh).
+- A [native application](https://github.com/lovasoa/dezoomify-rs)
 
 # Tiles proxy
 
