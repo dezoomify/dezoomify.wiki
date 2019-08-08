@@ -1,7 +1,7 @@
-A bug in both Firefox and Chrome prevents large images from being saved to disk. The bug has been reported [to dezoomify itself](https://github.com/lovasoa/dezoomify/issues/24), and [to Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1200524). Disabling hardware acceleration (Options | general | uncheck "Use hardware acceleration when available") in Firefox does seem to mitigate this bug somewhat, although there is still a delay between choosing to save the image and the download dialog. Hardware acceleration should also be enabled again for everyday use of the browser.
+Very large images require a lot of memory to be displayed and processed, and trying to load them in a browser can trigger browser bugs or make your desktop unresponsive. You have several options if you want to download such large images:
 
-Dezoomify also implements two solutions to work around this bug:
-
+ * Use [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs), a command-line desktop application that can dezoom even very large images.
+ * [Limit the size of the image](#limiting-the-size-of-the-image)
  * Use the [dezoomify node application](https://github.com/lovasoa/dezoomify/wiki/Node-app-for-shell-and-batch-usage): this solution requires you to download tools, but works even with very large images (your computer still has to have enough RAM to store all the pixels of the full image, though).
  * Make dezoomify [require tiles through a proxy](#tiles-proxy): it works right from the usual dezoomify website, but makes the image load slower, increases the load on our server, and may still fail on very large images.
 
