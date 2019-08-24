@@ -30,6 +30,17 @@ You just have to find the adress of the server that serves their zoomable images
 An IIIF server can be configured to limit the maximum size of downloaded images.
 In that case, you may want to use dezoomify on that image.
 
-If you are in that case, follow the instructions above, and once you get the tiles URL (`{scheme}://{server}{/prefix}/{identifier}/{region}/{size}/{rotation}/{quality}.{format}`), enter it into dezoomify in the following form:
+If you are in that case, follow the instructions above, and once you get the tiles URL (`{scheme}://{server}{/prefix}/{identifier}/{region}/{size}/{rotation}/{quality}.{format}`), enter it into dezoomify in the following form: `{scheme}://{server}{/prefix}/{identifier}/info.json`.
 
-`{scheme}://{server}{/prefix}/{identifier}/info.json`
+### Example
+If an image tile is found at 
+
+```
+http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/2048,2048,1024,1024/1024,/0/native.jpg
+```
+
+than you can submit the following to dezoomify:
+
+```
+http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/info.json
+```
