@@ -5,16 +5,10 @@ Copy and paste the url of the webpage that contains your zoomable image to the t
 
 If it doesn't work, see the other questions below.
 
-## 'Select automatically' doesn't work. How to know which radio box to check ?
-The radio boxes allow you to choose the dezoomer used for your image.
-Sometimes, the name of the dezoomer will appear along with the image viewer.
-Sometimes, it doesn't. If so, you can try to right-click the zoomable image from your browser, then choose *Inspect this element*, and try to find clues about the dezoomer used in the code that appears. Alternatively,you can view the source code of the page using `Ctrl-U` on most browsers.
+## Dezoomify cannot find a dezoomer for my page. What to do ?
 
-If you found the right dezoomer to use, but dezoomify still doesn't work, see the next point.
-
-## The page uses an image viewer supported by dezoomify, but dezoomify still doesn't work. What to do ?
-
-Sometimes, dezoomify fails to find the required information file. You can try to find it yourself.
+In order to download an image, dezoomify needs a small meta-information file.
+Sometimes the URL of this file can be found automatically just by looking at the image viewer webpage, sometimes it cannot. In that case, you can try to find this URL yourself:
 
  * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). ![Open network console in firefox](http://pix.toile-libre.org/upload/original/1461842999.png)
  * Select *XHR* at the top of the inspector. ![network console XHR](http://pix.toile-libre.org/upload/original/1461843046.png)
@@ -22,6 +16,14 @@ Sometimes, dezoomify fails to find the required information file. You can try to
  * You will see all the resources loaded by the page appear in the network inspector. Search for the image information file. it's usually a small (< 5 Kb) `.json`, `.xml`, or `.dzi` file. For zoomify, this file is called *ImageProperties.xml*. ![Found meta file](http://pix.toile-libre.org/upload/original/1461843093.png)
  * Copy the URL of this small file. ![copy url](http://pix.toile-libre.org/upload/original/1461843129.png)
  * Paste the the URL to this information file to dezoomify. It should then be able to load your image.
+
+## How to know which radio box to check ?
+A *dezoomer* is a small part of dezoomify that handles a specific zoomable image format.
+The radio boxes allow you to choose the dezoomer used for your image. 
+When *Select automatically* does not work, you can try to manually find out which image format was used for your image.
+Sometimes, the name of the image format will appear along with the image viewer.
+Sometimes, it doesn't. If so, you can try to right-click the zoomable image from your browser, then choose *Inspect this element*, and try to find clues about the dezoomer used in the code that appears. Alternatively,you can view the source code of the page using `Ctrl-U` on most browsers.
+
 
 ## The page uses an image viewer that is not supported by dezoomify. Is there still a chance ?
 Yes, there is!
