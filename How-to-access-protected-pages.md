@@ -29,3 +29,7 @@ In order activate the tile proxy, just [open your browser console](https://kb.ma
 ```js
 ZoomManager.proxy_tiles = "proxy.php";
 ```
+
+## If you need to set a particular header
+
+If your site has more particular restrictions, and you have to set a certain HTTP header to a certain value, then you can use [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs). It lets you set the HTTP headers to send when requesting tiles.
