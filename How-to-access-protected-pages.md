@@ -17,3 +17,9 @@ In the first case, when the page is protected by login, the site usually learns 
  * Paste the Url of your session-protected page in dezoomify, as you would do normally.
  * Press *Submit*
  * Enjoy
+
+## When the site tries to check that the image is not requested from another site
+
+During normal navigation, when loading a new page, your web browser sends to the server the URL of the previously visited page, in the *Referer HTTP header*. When loading the image tiles from dezoomify, your browser sends to the image server the information that you are currently visiting dezoomify, and not their own site. Some servers might then block the request, and return a **403 Forbidden** response.
+
+Dezoomify has an option to proxy tile requests through another server instead of loading them directly from your browser. This other server can then spoof the *Referer* header, to hide the fact that the request does not come from the site itself.
