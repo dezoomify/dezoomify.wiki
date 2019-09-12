@@ -1,3 +1,5 @@
+> **Important note** If you are looking for a faster and easier-to-use command-line dezoomification tool, have a look at [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs) first.
+
 Dezoomify can be used through the Terminal for faster operation, batch processing, and saving large images. This works through a [Node.js](https://nodejs.org/en/) application that downloads the image and saves it.
 
 A separate [shell script](https://github.com/lovasoa/dezoom.sh) is also available.
