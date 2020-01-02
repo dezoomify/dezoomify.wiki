@@ -28,14 +28,14 @@ Sometimes, it doesn't. If so, you can try to right-click the zoomable image from
 ## The page uses an image viewer that is not supported by dezoomify. Is there still a chance ?
 Yes, there is!
 
-Dezoomify has a *generic* dezoomer, that tries to be clever and guess how many tiles there are, and stitch them together.
+Dezoomify has a [*generic* dezoomer](https://github.com/lovasoa/dezoomify/wiki/Generic-dezoomer-tutorial), that tries to be clever and guess how many tiles there are, and stitch them together.
 
-If your image is composed of multiple tiles, find the url of the tiles. For instance, you can use the Network inspector of your browser (`Ctrl-Shift-Q` on Firefox). Once you found an image url, try to spot inside it the coordinates of the tile inside the global image. Replace the horizontal coordinate by `{{X}}` and the vertical coordinate by `{{Y}}`.
+If your image is composed of multiple tiles, find the url of the tiles. For instance, you can use the Network inspector of your browser (`Ctrl-Shift-Q` on Firefox). Once you found an image url, try to spot inside it the coordinates of the tile inside the global image. Replace the horizontal coordinate by `{{X}}` and the vertical coordinate by `{{Y}}`. See the [detailed tutorial](https://github.com/lovasoa/dezoomify/wiki/Generic-dezoomer-tutorial) for more information.
 
 Paste the resulting url in dezoomify. The generic dezoomer should be able to dezoom it. 
 
 ### Tutorial video
-There is a tutorial video about the "generic dezoomer" on youtube: https://youtu.be/SY1dZe7MrUQ.
+There is a tutorial video about the *generic dezoomer* on youtube: https://youtu.be/SY1dZe7MrUQ.
 
 ## It still doesn't work
 
