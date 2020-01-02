@@ -31,3 +31,5 @@ On firefox, you can open the network inspector directly:
 
 6. Click submit.
 7. Once the image is fully downloaded (this can take several minutes), right-click on it and choose *Save as*.
+
+The template URL you created at step 5 should also work with [dezoomify-rs](https://github.com/lovasoa/dezoomify-rs). This can be useful when the image is too large to be dezoomed in a web browser.
