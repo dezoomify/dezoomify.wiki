@@ -14,7 +14,7 @@ On firefox, you can open the network inspector directly:
 <img width="1017" alt="image" src="https://user-images.githubusercontent.com/552629/71657295-8b364280-2d3f-11ea-9311-ed465da48296.png">
 
 
-3. Zoom on the image until you reach the maximal zoom level
+3. Zoom on the image until you reach the maximal zoom level. While you zoom and pan into the image, new lines should appear in the network inspector: one line for each tile of the image that is displayed. Their type should be *jpeg* of *png*.
 
 <img width="1338" alt="image" src="https://user-images.githubusercontent.com/552629/71657428-157ea680-2d40-11ea-84de-1672c7850e5c.png">
 
