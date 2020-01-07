@@ -72,7 +72,8 @@ To change this limit, in firefox, open a new page, and type `about:config` in th
 See the [*very large images* wiki page](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
 
 ## I have too much money and want to give you some.
-I don't accept donations, but if you want to pay for hosting the main dezoomify server, get in touch through github issues. 
+Good news: I do now accept donations ! See my [sponsoring page](https://github.com/sponsors/lovasoa).
+Funding dezoomify could allow to pay for a better web host, a domain name, and the development of new features.
 
 ## My problem isn't listed above.
 First, try to desactivate all your browser plugins. Some poorly coded plugins may prevent dezoomify from working.
