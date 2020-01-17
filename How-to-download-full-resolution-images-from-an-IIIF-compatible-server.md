@@ -24,12 +24,6 @@ You just have to find the adress of the server that serves their zoomable images
  * Replace the `region` by `full`, the `size` by `full` and the `quality` by `native`.
    * In our previous examples, that gives `http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/full/full/0/native.jpg`
  * And voilà! You found the url of the full-quality image.
-*
- * Sometimes, the structure of the URL doesn't follow this pattern. For instance, it might be
-`http://161.111.171.57/fcgi-bin/iipsrv.fcgi?FIF=/Catalogo/Fanerogamia/IMGS_web/IMGS_jp2/MA-01-00252821.jp2&WID=192&QLT=98&CVT=jpeg`
-* With some fiddling, we can find the meaning of each of the sections of the URL after the identifier `IMGS_jp2`
-* We get the link to the full size image when we modify the last sections of the URL to
-`http://161.111.171.57/fcgi-bin/iipsrv.fcgi?FIF=/Catalogo/Fanerogamia/IMGS_web/IMGS_jp2/MA-01-00252821.jp2&WID=full&QLT=100&CVT=jpeg`
 
 ## If maximum size is limited
 
