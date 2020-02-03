@@ -8,7 +8,11 @@ If it doesn't work, see the other questions below.
 ## Dezoomify cannot find a dezoomer for my page. What to do ?
 
 In order to download an image, dezoomify needs a small meta-information file.
-Sometimes the URL of this file can be found automatically just by looking at the image viewer webpage, sometimes it cannot. In that case, you can try to find this URL yourself:
+Sometimes the URL of this file can be found automatically just by looking at the image viewer webpage, sometimes it cannot.
+
+> **New** : There is now a browser extension that can find these meta-information files automatically. It is currently in beta. Download the [dezoomify firefox extension](https://addons.mozilla.org/en-US/firefox/addon/dezoomify/) or the [dezoomify chrome extension](https://chrome.google.com/webstore/detail/dezoomify/iapjjopjejpelnfdonefbffahmcndfbm), and help improving it by [reporting issues](https://github.com/lovasoa/dezoomify-extension/issues/1).
+
+In that case, you can try to find this URL yourself:
 
  * In the browser window that contains your zoomable image, open your browser's network inspector (*Tools > Web development > Network* in firefox). ![Open network console in firefox](http://pix.toile-libre.org/upload/original/1461842999.png)
  * Select *XHR* at the top of the inspector. ![network console XHR](http://pix.toile-libre.org/upload/original/1461843046.png)
