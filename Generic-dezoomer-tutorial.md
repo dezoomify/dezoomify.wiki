@@ -24,7 +24,7 @@ On firefox, you can open the network inspector directly:
 
 <img width="1011" alt="image" src="https://user-images.githubusercontent.com/552629/71657635-064c2880-2d41-11ea-8536-4d147808d325.png">
 
-5. Paste the URL you copied into dezoomify. The URL you pasted should contain [parameters](https://en.wikipedia.org/wiki/Query_string), in the form of an ampersand (`&`), followed by a name, followed by an equal sign (`=`), followed by a value. You will have to guess which of the parameters is for the x coordinate, and which is for the y coordinate. Usually, their names are quite explicit, such as `x` and `y`. Once you found them, change their values (the number after the `=` and before the next `&`) with `{{X}}` and `{{Y}}` respectively. For instance, if the original URL was `http://example.com/tiles?x=34&y=75`, change it to `http://example.com/tiles?x={{X}}&y={{Y}}`.
+5. Paste the URL you copied into dezoomify. The URL you pasted should contain [parameters](https://en.wikipedia.org/wiki/Query_string). Often, they take the form of an ampersand (`&`), followed by a name, followed by an equal sign (`=`), followed by a value. They can also just be numbers around the end of the URL. You will have to guess which of the parameters is for the x coordinate, and which is for the y coordinate. Usually, their names are quite explicit, such as `x` and `y`. Once you found them, change their values (the number after the `=` and before the next `&`) with `{{X}}` and `{{Y}}` respectively. For instance, if the original URL was `http://example.com/tiles?x=34&y=75`, change it to `http://example.com/tiles?x={{X}}&y={{Y}}`.
 
 <img width="1338" alt="image" src="https://user-images.githubusercontent.com/552629/71657584-d8ff7a80-2d40-11ea-8edb-2e94ae0bf99c.png">
 
