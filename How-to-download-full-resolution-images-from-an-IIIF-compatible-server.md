@@ -44,3 +44,6 @@ than you can submit the following to dezoomify:
 ```
 http://libimages.princeton.edu/loris/pudl0030%2F021%2F00000001.jp2/info.json
 ```
+
+## If dezoomify freezes
+If you are dealing with a very large image, you can follow the following specialized [instructions on how to handle huge images](https://github.com/lovasoa/dezoomify/wiki/Very-large-images).
