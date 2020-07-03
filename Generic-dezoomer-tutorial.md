@@ -26,8 +26,9 @@ On firefox, you can open the network inspector directly:
 
 5. Paste the URL you copied into dezoomify. The URL you pasted should contain [parameters](https://en.wikipedia.org/wiki/Query_string). Often, they take the form of an ampersand (`&`), followed by a name, followed by an equal sign (`=`), followed by a value. They can also just be numbers around the end of the URL. You will have to guess which of the parameters is for the x coordinate, and which is for the y coordinate. Usually, their names are quite explicit, such as `x` and `y`. Once you found them, change their values (the number after the `=` and before the next `&`) with `{{X}}` and `{{Y}}` respectively. 
 
-   1. For instance, if the original URL was `http://example.com/tiles?x=34&y=75`, change it to `http://example.com/tiles?x={{X}}&y={{Y}}`.
-   1. If the original URL was `http://example.com/my_image/tile_34_75.jpg`, change it to `http://example.com/my_image/tile_{{X}}_{{Y}}.jpg`
+   - For instance, if the original URL was `http://example.com/tiles?x=34&y=75`, change it to `http://example.com/tiles?x={{X}}&y={{Y}}`.
+   - If the original URL was `http://example.com/my_image/tile_34_75.jpg`, change it to `http://example.com/my_image/tile_{{X}}_{{Y}}.jpg`
+   - If the numbers are zero-padded, you can add a colon, then a `0`, then the padding width after the coordinate. For instance, if the first tile number is `001` instead of `1`, use `{{X:03}}` and `{{Y:03}}`. So, for `http://example.com/my_image/tile_0034_0075.jpg`, use the template  `http://example.com/my_image/tile_{{X:04}}_{{Y:04}}.jpg`.
 
 <img width="1338" alt="image" src="https://user-images.githubusercontent.com/552629/71657584-d8ff7a80-2d40-11ea-8edb-2e94ae0bf99c.png">
 
