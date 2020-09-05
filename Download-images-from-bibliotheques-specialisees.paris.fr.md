@@ -1,6 +1,6 @@
 
 
-Downoading from  **bibliotheques-specialisees.paris.fr** is quite easy if you use Firefox.
+Downloading from  **bibliotheques-specialisees.paris.fr** is quite easy if you use Firefox.
 
 
 Here is an example :
