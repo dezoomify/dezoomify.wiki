@@ -1,6 +1,6 @@
 
 
-Downloading from  **bibliotheques-specialisees.paris.fr** is quite easy if you use Firefox.
+Downloading from  **bibliotheques-specialisees.paris.fr** is quite easy if you use Firefox, thanks to dezoomify's [generic dezoomer](https://github.com/lovasoa/dezoomify/wiki/Generic-dezoomer-tutorial).
 
 
 Here is an example :
