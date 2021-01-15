@@ -10,7 +10,8 @@ In both cases, the restriction can be lifted by sending the right [HTTP headers]
 In the first case, when the page is protected by login, the site usually learns about the connected users via *cookies*. You can have dezoomify send the necessary cookies to the site by following this procedure:
 
  * Find the cookie that authenticates you on the site.
-    * (in firefox, from the site's page, you can do "Ctrl-I" > "Security" > "View Cookies"
+    * in firefox, use the [Storage Inspector](https://developer.mozilla.org/en-US/docs/Tools/Storage_Inspector)
+    * in chrome, use the [Application Pane](https://developers.google.com/web/tools/chrome-devtools/storage/cookies) of the DevTools
  * Open dezoomify.
  * Open the web console inside dezoomify. (In firefox: Ctrl-Maj-K)
  * Type: `ZoomManager.cookies = "Cookie1=Value1; Cookie2=Value2"`(replace *Cookie1*, *Value1*, etc., by the actual name of your cookies, that you found at step 1).
