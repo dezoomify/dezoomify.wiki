@@ -28,7 +28,6 @@ When *Select automatically* does not work, you can try to manually find out whic
 Sometimes, the name of the image format will appear along with the image viewer.
 Sometimes, it doesn't. If so, you can try to right-click the zoomable image from your browser, then choose *Inspect this element*, and try to find clues about the dezoomer used in the code that appears. Alternatively,you can view the source code of the page using `Ctrl-U` on most browsers.
 
-
 ## The page uses an image viewer that is not supported by dezoomify. Is there still a chance ?
 Yes, there is!
 
@@ -40,6 +39,14 @@ Paste the resulting url in dezoomify. The generic dezoomer should be able to dez
 
 ### Tutorial video
 There is a tutorial video about the *generic dezoomer* on youtube: https://youtu.be/SY1dZe7MrUQ.
+
+## I see an error saying *Check that your internet connection is working and that you can access this URL: http://...*
+
+Google chrome tries to prevent HTTPS websites to load images coming from HTTP sites (see [their justification](https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html)). Since dezoomify itself is served over HTTPS, if you try to load images coming from old insecure websites that do not support HTTPS, dezoomify will display the **Unable to load tile** error.
+
+You can manually add dezoomify to the list of HTTPS sites authorized to load HTTP content by updating your chrome preferences in  `chrome://settings/content/insecureContent`
+
+![image](https://user-images.githubusercontent.com/552629/113601565-c9f13180-9641-11eb-93b7-d97aa141124d.png)
 
 ## It still doesn't work
 
