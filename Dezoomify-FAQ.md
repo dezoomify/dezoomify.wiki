@@ -44,9 +44,13 @@ There is a tutorial video about the *generic dezoomer* on youtube: https://youtu
 
 Google chrome tries to prevent HTTPS websites to load images coming from HTTP sites (see [their justification](https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html)). Since dezoomify itself is served over HTTPS, if you try to load images coming from old insecure websites that do not support HTTPS, dezoomify will display the **Unable to load tile** error.
 
-You can manually add dezoomify to the list of HTTPS sites authorized to load HTTP content by updating your chrome preferences in  `chrome://settings/content/insecureContent`
+You can manually add dezoomify to the list of HTTPS sites authorized to load HTTP content by updating your chrome preferences in  
 
-![image](https://user-images.githubusercontent.com/552629/113601565-c9f13180-9641-11eb-93b7-d97aa141124d.png)
+```
+chrome://settings/content/insecureContent
+```
+
+![chrome secure content settings page screenshot](https://user-images.githubusercontent.com/552629/113608141-720af880-964a-11eb-9032-b6dae930718f.png)
 
 ## It still doesn't work
 
