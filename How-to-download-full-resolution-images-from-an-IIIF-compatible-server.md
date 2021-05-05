@@ -1,7 +1,7 @@
 # IIIF
 The [International Image Interoperability Framework](http://iiif.io/) is a zoomable image framework that has an [open API](http://iiif.io/api/image/2.1/#introduction). 
 
-There are several server that are compatible with this open API, including **Loris** and **IIPImage**. These server are often used to display zoomable images on websites.
+There are several server that are compatible with this open API, including **Loris** and **IIPImage**. These servers are often used to display zoomable images on websites.
 
 Often, people want to use dezoomify, because websites offer only zoomable versions of their images, and no direct download links to full-quality images.
 
