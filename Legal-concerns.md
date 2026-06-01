@@ -4,4 +4,4 @@ The authors of the software decline any responsibility for the usage you make of
 
 The authors, maintainers, and hosts of dezoomify are not responsible for the use you make of the tool.
 
-[International copyright](https://www.rightsdirect.com/international-copyright-basics/) is hard. To determine the effective copyright of any work when the countries of the author, location of production/publication of the work, hosting by 3rd parties and the country of the downloader need to be taken into account, is complex and you should consult an intellectual property lawyer if you want certainty about the legality of your (intended) usage.
+[International copyright](https://www.wipo.int/en/web/copyright) is hard. To determine the effective copyright of any work when the countries of the author, location of production/publication of the work, hosting by 3rd parties and the country of the downloader need to be taken into account, is complex and you should consult an intellectual property lawyer if you want certainty about the legality of your (intended) usage.
